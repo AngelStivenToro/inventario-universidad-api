@@ -5,6 +5,7 @@ import lombok.*;
 
 import java.util.Set;
 
+// Este es el entidad EstadoEntity
 @Entity(name = "estado")
 @NoArgsConstructor
 @AllArgsConstructor
